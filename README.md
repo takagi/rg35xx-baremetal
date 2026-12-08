@@ -17,6 +17,8 @@ Bare-metal programs for the Anbernic RG35XX (2024), a handheld with an Allwinner
 | Fluid | Cornell box | Glass Cornell box |
 | ![Jensen's box](docs/images/jensen.png) | ![Diamond](docs/images/diamond.png) | ![Teapot](docs/images/teapot.png) |
 | Jensen's box | Diamond | Teapot |
+| ![Pipes](docs/images/pipes.png) | | |
+| Pipes | | |
 
 ## How it boots
 
