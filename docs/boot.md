@@ -28,7 +28,7 @@ Keep `bootdelay` at 1 or more if you use the UART: at 0 you cannot stop U-Boot, 
 
 ## The dispatcher
 
-U-Boot here is 32-bit and has no `if`, so a few lines of ARM assembly decide. If MENU is up, they copy the core over the kernel's place in the boot image in RAM. If MENU is down, they leave it, and the stock Linux boots.
+The dispatcher (`dispatch32.S`) is a few lines of 32-bit ARM assembly run just before `bootm`. It replaces the Linux kernel with the core in RAM, so `bootm` boots the core the same way it would boot the kernel. Holding MENU at power-on skips the replacement, so the stock Linux boots as usual.
 
 ## The core
 
