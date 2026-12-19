@@ -2,6 +2,8 @@
 
 Bare-metal programs for the Anbernic RG35XX (2024), a handheld with an Allwinner H700 (four Cortex-A53 cores) and a 640×480 screen. There is no Linux underneath: the stock U-Boot starts the code, which then drives the hardware directly.
 
+<p align="center"><img src="docs/images/device.jpg" width="360" alt="The RG35XX (2024) showing a path-traced Cornell box with a mirror ball and a glass ball"></p>
+
 ## What runs
 
 - **Fluid**: Stable Fluids smoke on four cores, about 59 fps.
